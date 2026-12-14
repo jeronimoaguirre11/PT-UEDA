@@ -232,7 +232,7 @@ export default function App() {
                 Correo institucional
                 <input
                   type="email"
-                  placeholder="valentina.restrepo@ueda.edu.co"
+                  placeholder="correo institucional"
                   value={correo}
                   onChange={(e) => setCorreo(e.target.value)}
                   required
@@ -421,7 +421,7 @@ export default function App() {
                     onClick={abrirAgenteN8n}
                     style={styles.n8nBtn}
                   >
-                    Abrir chat en n8n / Gemini ↗
+                    Abrir chatbot - Recomendaciones
                   </button>
                 </div>
 
